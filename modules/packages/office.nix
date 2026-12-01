@@ -3,7 +3,8 @@
 {
 
 environment.systemPackages = with pkgs; [
-    google-chrome
+    librewolf # about:config | toolkit.tabbox.switchByScrolling True;
+    # google-chrome # includes heavy "local-model weights.bin" consider replacing
     onlyoffice-desktopeditors
 
     element-desktop
