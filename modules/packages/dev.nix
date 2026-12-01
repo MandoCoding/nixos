@@ -14,7 +14,7 @@ environment.systemPackages = with pkgs; [
     git-filter-repo
 
     # Vault CLI
-    pkgs-unstable.vault-bin
+    # pkgs-unstable.vault-bin
 
     # Editors
     pkgs-unstable.jetbrains.idea

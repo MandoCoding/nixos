@@ -26,7 +26,7 @@ environment.systemPackages = with pkgs; [
 	unzip
 	
 	# Terminal TUI
-	gdu #ncdu alternative
+	pkgs-unstable.gdu # modern ncdu
 	yazi
 	tre-command #static tree
 
