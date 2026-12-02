@@ -12,7 +12,7 @@ environment.systemPackages = with pkgs; [
 
     # general
     discord # discord client
-    pkgs-unstable.obsidian
+    obsidian
     zenBrowser.packages.${pkgs.stdenv.hostPlatform.system}.default
     gparted
 
