@@ -3,10 +3,12 @@
 {
 
 environment.systemPackages = with pkgs; [
-    librewolf # about:config | toolkit.tabbox.switchByScrolling True;
-    # google-chrome # includes heavy "local-model weights.bin" consider replacing
-    onlyoffice-desktopeditors
+    librewolf
+    # about:config
+        # toolkit.tabbox.switchByScrolling | True;
+        # middlemouse.paste | False;
 
+    onlyoffice-desktopeditors
     element-desktop
     keepassxc
 
