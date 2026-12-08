@@ -17,7 +17,6 @@
     ## enable desktops
     ../../modules/desktop/desktop-base.nix
     ../../modules/desktop/kde.nix
-    # ../../modules/desktop/hyprland.nix
 
     ## enable additional services
     ../../modules/services/docker.nix
@@ -52,5 +51,5 @@
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
-  system.stateVersion = "26.05";
+  system.stateVersion = "26.11";
 }
